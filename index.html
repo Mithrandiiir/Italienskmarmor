@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Italiensk Marmor – Exklusiv Kvalitet</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  <style>
+    body {
+      background-color: #fafafa;
+      color: #333;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    nav {
+      background-color: white;
+      border-bottom: 1px solid #ddd;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    h1, h2, h3 {
+      color: #222;
+    }
+    figure img {
+      border-radius: 8px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+    figure img:hover {
+      transform: scale(1.02);
+    }
+    .grid {
+      gap: 2rem;
+    }
+    footer {
+      margin-top: 3rem;
+      border-top: 1px solid #ddd;
+      padding-top: 1rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="container-fluid">
+  <ul>
+    <li><strong>Italiensk Marmor</strong></li>
+  </ul>
+  <ul>
+    <li><a href="#">Hem</a></li>
+    <li><a href="#produkter">Produkter</a></li>
+    <li><a href="#kontakt" role="button">Kontakta oss</a></li>
+  </ul>
+</nav>
+
+<main class="container">
+  <div class="grid">
+    <section>
+      <hgroup>
+        <h2>Exklusiv Italiensk Marmor</h2>
+        <h3>Från Italien till ditt hem</h3>
+      </hgroup>
+      <p>Vi erbjuder högkvalitativ marmor direkt från Italien, perfekt för kök, badrum, golv och väggar. Vårt sortiment kombinerar tidlös elegans med slitstyrka, vilket gör varje projekt unikt och exklusivt.</p>
+      <figure>
+        <img src="https://i.imgur.com/56rR2Uo.png" alt="Lyxig vardagsrumsmiljö med italiensk marmor" />
+        <figcaption><a href="#" target="_blank">Se fler inspirationsbilder</a></figcaption>
+      </figure>
+
+      <h3 id="produkter">Våra produkter</h3>
+      <p>Vi har ett brett utbud av marmorplattor, skivor och specialanpassade lösningar för ditt projekt.</p>
+      <figure>
+        <img src="https://i.imgur.com/BIhZrSl.png" alt="Italiensk marmorskiva" />
+        <figcaption><a href="#" target="_blank">Läs mer om våra produkter</a></figcaption>
+      </figure>
+
+      <h3>Inspiration</h3>
+      <p>Upptäck hur våra kunder har förvandlat sina hem med exklusiv marmor från Italien.</p>
+      <figure>
+        <img src="https://i.imgur.com/Wgff5Fs.png" alt="Modernt kök med italiensk marmor" />
+        <figcaption><a href="#" target="_blank">Utforska fler projekt</a></figcaption>
+      </figure>
+    </section>
+  </div>
+</main>
+
+<section aria-label="Subscribe example" id="kontakt">
+  <div class="container">
+    <article>
+      <hgroup>
+        <h2>Kontakta oss</h2>
+        <h3>Få offert eller ställ frågor</h3>
+      </hgroup>
+      <form class="grid">
+        <input type="text" id="firstname" name="firstname" placeholder="Ditt namn" aria-label="Ditt namn" required />
+        <input type="email" id="email" name="email" placeholder="Din e-post" aria-label="Din e-post" required />
+        <button type="submit" onclick="event.preventDefault()">Skicka</button>
+      </form>
+    </article>
+  </div>
+</section>
+
+<footer class="container">
+  <small><a href="#">Integritetspolicy</a> • <a href="#">Villkor</a></small>
+</footer>
+
+</body>
+</html>
